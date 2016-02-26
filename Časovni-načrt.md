@@ -5,16 +5,16 @@
 
 **2. teden** (29.2. - 6.3.)
 * Izboljšave v načrtu uporabniškega vmesnika (po predavanjih)
-* Programiranje
+* Programiranje grafičnega vmesnika
 * Dokumentacija
 
 **3. teden** (7.3. - 13.3.)
-* Programiranje
+* Programiranje AI
 * Testiranje
 * Dokumentacija
 
 **4. teden** (14.3. - 20.3.)
-* Programiranje
+* Programiranje AI
 * Testiranje
 * Dokumentacija
 
